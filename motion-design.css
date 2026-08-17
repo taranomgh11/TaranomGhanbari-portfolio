@@ -1,0 +1,614 @@
+/* ==================================================
+   MOTION DESIGN PAGE
+   ================================================== */
+
+
+/* ==================================================
+   GENERAL PAGE SETTINGS
+   ================================================== */
+
+.motion-page {
+
+    width: 100%;
+
+    padding: 65px 4vw 0 4vw;
+
+}
+
+
+
+/* ==================================================
+   MOTION PROJECT
+   ================================================== */
+
+.motion-project {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.55fr) minmax(300px, 0.85fr);
+
+    gap: 55px;
+
+    align-items: center;
+
+    margin-bottom: 120px;
+
+}
+
+
+
+/* ==================================================
+   VIDEO WRAPPER
+   ================================================== */
+
+.motion-video-wrapper {
+
+    width: 100%;
+
+    position: relative;
+
+    background-color: var(--dark-gray);
+
+    overflow: hidden;
+
+}
+
+
+
+/* ==================================================
+   VIDEO
+   ================================================== */
+
+.motion-video-wrapper video {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    aspect-ratio: 16 / 9;
+
+    background-color: var(--black);
+
+    object-fit: contain;
+
+}
+
+
+
+/* ==================================================
+   CUSTOM PLAY BUTTON
+   ================================================== */
+
+.video-load-button {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 64px;
+
+    height: 64px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.65);
+
+    background-color: rgba(17, 18, 17, 0.78);
+
+    color: var(--white);
+
+    font-size: 24px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        opacity 0.25s ease;
+
+    z-index: 5;
+
+}
+
+
+.video-load-button:hover {
+
+    transform: translate(-50%, -50%) scale(1.08);
+
+    background-color: rgba(17, 18, 17, 0.95);
+
+}
+
+
+.video-load-button.hidden {
+
+    opacity: 0;
+
+    pointer-events: none;
+
+}
+
+
+
+/* ==================================================
+   MOTION CONTENT
+   ================================================== */
+
+.motion-content {
+
+    width: 100%;
+
+    max-width: 700px;
+
+}
+
+
+.motion-content h2 {
+
+    margin: 0 0 22px 0;
+
+    color: var(--white);
+
+    font-size: clamp(23px, 2.2vw, 34px);
+
+    font-weight: 700;
+
+    letter-spacing: 0.4px;
+
+    line-height: 1.3;
+
+}
+
+
+.motion-content p {
+
+    margin: 0;
+
+    color: #f0f0f0;
+
+    font-size: clamp(14px, 1.15vw, 17px);
+
+    line-height: 1.8;
+
+    font-weight: 300;
+
+}
+
+
+
+/* ==================================================
+   ANIMATION SOUND DESIGN
+   ================================================== */
+
+.sound-design-section {
+
+    width: 100%;
+
+    margin-bottom: 120px;
+
+}
+
+
+
+/* ==================================================
+   SOUND DESIGN VIDEO GRID
+   ================================================== */
+
+.sound-video-grid {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+
+}
+
+
+.sound-video-item {
+
+    width: 100%;
+
+}
+
+
+.sound-video-item .motion-video-wrapper video {
+
+    aspect-ratio: 16 / 9;
+
+}
+
+
+
+/* ==================================================
+   SOUND DESIGN DESCRIPTION
+   ================================================== */
+
+.sound-design-content {
+
+    width: 100%;
+
+    max-width: 950px;
+
+    margin-top: 38px;
+
+}
+
+
+.sound-design-content h2 {
+
+    margin: 0 0 22px 0;
+
+    color: var(--white);
+
+    font-size: clamp(23px, 2.2vw, 34px);
+
+    font-weight: 700;
+
+    letter-spacing: 0.4px;
+
+    line-height: 1.3;
+
+}
+
+
+.sound-design-content p {
+
+    margin: 0;
+
+    color: #f0f0f0;
+
+    font-size: clamp(14px, 1.15vw, 17px);
+
+    line-height: 1.8;
+
+    font-weight: 300;
+
+}
+
+
+
+/* ==================================================
+   FOOTER / END OF PAGE
+   ================================================== */
+
+.portfolio-footer {
+
+    width: 100%;
+
+    margin-top: 100px;
+
+    padding: 0 4vw 35px 4vw;
+
+}
+
+
+.footer-line {
+
+    width: 100%;
+
+    height: 1px;
+
+    background-color: var(--light-gray);
+
+}
+
+
+
+/* ==================================================
+   TABLET
+   ================================================== */
+
+@media (max-width: 991.98px) {
+
+
+    .motion-page {
+
+        padding-left: 4vw;
+
+        padding-right: 4vw;
+
+    }
+
+
+    .motion-project {
+
+        grid-template-columns:
+            minmax(0, 1.35fr) minmax(250px, 0.85fr);
+
+        gap: 35px;
+
+        margin-bottom: 95px;
+
+    }
+
+
+    .motion-content h2 {
+
+        font-size: 27px;
+
+    }
+
+
+    .motion-content p {
+
+        font-size: 15px;
+
+        line-height: 1.75;
+
+    }
+
+
+    .sound-video-grid {
+
+        gap: 20px;
+
+    }
+
+
+    .sound-design-section {
+
+        margin-bottom: 95px;
+
+    }
+
+}
+
+
+
+/* ==================================================
+   MOBILE
+   ================================================== */
+
+@media (max-width: 767.98px) {
+
+
+    .motion-page {
+
+        padding: 35px 20px 0 20px;
+
+    }
+
+
+
+    /* ==========================================
+       MOTION PROJECT
+       ========================================== */
+
+    .motion-project {
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 28px;
+
+        margin-bottom: 75px;
+
+    }
+
+
+    .motion-video-wrapper {
+
+        width: 100%;
+
+    }
+
+
+    .motion-video-wrapper video {
+
+        width: 100%;
+
+        aspect-ratio: 16 / 9;
+
+    }
+
+
+
+    /* ==========================================
+       TEXT
+       ========================================== */
+
+    .motion-content {
+
+        width: 100%;
+
+        max-width: none;
+
+    }
+
+
+    .motion-content h2 {
+
+        font-size: 25px;
+
+        margin-bottom: 15px;
+
+        line-height: 1.35;
+
+    }
+
+
+    .motion-content p {
+
+        font-size: 14px;
+
+        line-height: 1.75;
+
+    }
+
+
+
+    /* ==========================================
+       PLAY BUTTON
+       ========================================== */
+
+    .video-load-button {
+
+        width: 56px;
+
+        height: 56px;
+
+        font-size: 21px;
+
+    }
+
+
+
+    /* ==========================================
+       SOUND DESIGN
+       ========================================== */
+
+    .sound-design-section {
+
+        margin-bottom: 75px;
+
+    }
+
+
+    .sound-video-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+    }
+
+
+    .sound-design-content {
+
+        margin-top: 30px;
+
+    }
+
+
+    .sound-design-content h2 {
+
+        font-size: 25px;
+
+        margin-bottom: 15px;
+
+    }
+
+
+    .sound-design-content p {
+
+        font-size: 14px;
+
+        line-height: 1.75;
+
+    }
+
+
+
+    /* ==========================================
+       FOOTER
+       ========================================== */
+
+    .portfolio-footer {
+
+        margin-top: 75px;
+
+        padding-left: 20px;
+
+        padding-right: 20px;
+
+        padding-bottom: 25px;
+
+    }
+
+}
+
+
+
+/* ==================================================
+   VERY SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 400px) {
+
+
+    .motion-page {
+
+        padding-left: 15px;
+
+        padding-right: 15px;
+
+    }
+
+
+    .motion-project {
+
+        gap: 23px;
+
+        margin-bottom: 65px;
+
+    }
+
+
+    .motion-content h2,
+    .sound-design-content h2 {
+
+        font-size: 22px;
+
+    }
+
+
+    .motion-content p,
+    .sound-design-content p {
+
+        font-size: 13px;
+
+        line-height: 1.7;
+
+    }
+
+
+    .sound-video-grid {
+
+        gap: 9px;
+
+    }
+
+
+    .video-load-button {
+
+        width: 50px;
+
+        height: 50px;
+
+        font-size: 19px;
+
+    }
+
+
+    .portfolio-footer {
+
+        padding-left: 15px;
+
+        padding-right: 15px;
+
+    }
+
+}

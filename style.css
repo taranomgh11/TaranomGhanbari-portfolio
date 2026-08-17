@@ -1,0 +1,1053 @@
+/* ==================================================
+   GENERAL SETTINGS
+   ================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: var(--main-gray);
+
+    color: var(--white);
+}
+
+
+
+/* ==================================================
+   COLOR SYSTEM
+   ================================================== */
+
+:root {
+
+    /* Main portfolio color */
+    --main-gray: #2D2E2D;
+
+    /* Darker variation */
+    --dark-gray: #222322;
+
+    /* Lighter variation */
+    --light-gray: #5A5B5A;
+
+    /* Very light gray */
+    --soft-gray: #BFC0BF;
+
+    /* White */
+    --white: #FFFFFF;
+
+    /* Black */
+    --black: #111211;
+}
+
+
+
+/* ==================================================
+   TOP HEADER
+   ================================================== */
+
+.portfolio-header {
+
+    width: 100%;
+
+    min-height: 55px;
+
+    background-color: var(--dark-gray);
+
+    border-bottom: 1px solid var(--light-gray);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+.portfolio-title {
+
+    margin: 0;
+
+    padding: 10px 20px;
+
+    text-align: center;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+    color: var(--white);
+}
+
+
+
+/* ==================================================
+   NAVIGATION BAR
+   ================================================== */
+
+.portfolio-nav {
+
+    width: 100%;
+
+    min-height: 70px;
+
+    background-color: var(--main-gray);
+
+    border-bottom: 1px solid var(--light-gray);
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.navigation-wrapper {
+
+    width: 100%;
+
+    position: relative;
+}
+
+
+
+/* ==================================================
+   DESKTOP NAVIGATION
+   ================================================== */
+
+.desktop-navigation {
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    gap: 30px;
+
+    padding: 20px 25px;
+}
+
+
+.desktop-navigation a {
+
+    color: var(--white);
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    letter-spacing: 0.4px;
+
+    transition:
+        opacity 0.3s ease,
+        color 0.3s ease;
+}
+
+
+.desktop-navigation a:hover {
+
+    color: #eeeeee;
+
+    opacity: 0.65;
+}
+
+
+
+/* ==================================================
+   MOBILE MENU BUTTON
+   ================================================== */
+
+.mobile-menu-button {
+
+    display: none;
+
+    width: 42px;
+
+    height: 38px;
+
+    margin: 10px 15px;
+
+    padding: 7px;
+
+    background: transparent;
+
+    border: 1px solid var(--light-gray);
+
+    cursor: pointer;
+}
+
+
+.mobile-menu-button span {
+
+    display: block;
+
+    width: 100%;
+
+    height: 2px;
+
+    margin: 5px 0;
+
+    background-color: var(--white);
+}
+
+
+
+/* ==================================================
+   MOBILE NAVIGATION
+   ================================================== */
+
+.mobile-navigation {
+
+    display: none;
+
+    width: 100%;
+
+    background-color: var(--dark-gray);
+
+    border-top: 1px solid var(--light-gray);
+}
+
+
+.mobile-navigation a {
+
+    display: block;
+
+    width: 100%;
+
+    padding: 14px 20px;
+
+    color: var(--white);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+    transition: background-color 0.3s ease;
+}
+
+
+.mobile-navigation a:hover {
+
+    background-color: var(--main-gray);
+}
+
+
+
+/* ==================================================
+   INTRO SECTION
+   ================================================== */
+
+.intro-section {
+
+    width: 100%;
+
+    min-height: calc(100vh - 125px);
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 50px 4vw;
+}
+
+
+
+/* ==================================================
+   PROFILE IMAGE
+   ================================================== */
+
+.profile-image-wrapper {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 15px;
+}
+
+
+.profile-image {
+
+    width: 100%;
+
+    max-width: 500px;
+
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+
+/* ==================================================
+   INTRO TEXT
+   ================================================== */
+
+.intro-text {
+
+    padding: 30px 3vw 30px 0;
+
+    max-width: 950px;
+}
+
+
+.intro-text h2 {
+
+    margin: 0 0 8px 0;
+
+    font-size: clamp(28px, 4vw, 52px);
+
+    font-weight: 500;
+
+    letter-spacing: 1px;
+}
+
+
+.intro-text h3 {
+
+    margin: 0 0 35px 0;
+
+    font-size: clamp(16px, 2vw, 24px);
+
+    font-weight: 400;
+
+    letter-spacing: 1px;
+
+    color: #dddddd;
+}
+
+
+.intro-text p {
+
+    margin: 0 0 22px 0;
+
+    max-width: 900px;
+
+    font-size: clamp(15px, 1.3vw, 19px);
+
+    line-height: 1.8;
+
+    font-weight: 300;
+
+    color: #f0f0f0;
+}
+
+
+
+/* ==================================================
+   RESUME BUTTONS
+   ================================================== */
+
+.resume-buttons {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    gap: 15px;
+
+    margin-top: 35px;
+
+    width: 100%;
+}
+
+
+.resume-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 150px;
+
+    padding: 11px 22px;
+
+    background-color: var(--dark-gray);
+
+    color: var(--white);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    letter-spacing: 0.3px;
+
+    border: 1px solid var(--light-gray);
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+
+.resume-button:hover {
+
+    background-color: var(--main-gray);
+
+    color: var(--white);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+
+.resume-button:active {
+
+    transform: translateY(0);
+
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.25);
+}
+
+
+
+/* ==================================================
+   PORTFOLIO CATEGORIES
+   ================================================== */
+
+.portfolio-categories {
+
+    width: 100%;
+
+    padding: 80px 4vw 20px 4vw;
+}
+
+
+
+/* ==================================================
+   CATEGORY ROW
+   ================================================== */
+
+.category-row {
+
+    width: 100%;
+
+    max-width: 1500px;
+
+    min-height: 500px;
+
+    margin: 0 auto 120px auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 6vw;
+}
+
+
+
+/* ==================================================
+   CATEGORY IMAGE
+   ================================================== */
+
+.category-image {
+
+    width: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+.category-image img {
+
+    width: 100%;
+
+    max-width: 650px;
+
+    height: auto;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+
+
+/* ==================================================
+   CATEGORY TEXT
+   ================================================== */
+
+.category-text {
+
+    width: 50%;
+
+    padding: 30px 0;
+}
+
+
+.category-text h2 {
+
+    margin: 0 0 25px 0;
+
+    font-size: clamp(28px, 3.5vw, 48px);
+
+    font-weight: 500;
+
+    letter-spacing: 0.8px;
+
+    color: var(--white);
+}
+
+
+.category-text p {
+
+    max-width: 700px;
+
+    margin: 0;
+
+    font-size: clamp(15px, 1.3vw, 18px);
+
+    line-height: 1.8;
+
+    font-weight: 300;
+
+    color: #f0f0f0;
+}
+
+
+
+/* ==================================================
+   CATEGORY BUTTON
+   ================================================== */
+
+.category-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-top: 30px;
+
+    padding: 11px 22px;
+
+    background-color: var(--dark-gray);
+
+    color: var(--white);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    letter-spacing: 0.3px;
+
+    border: 1px solid var(--light-gray);
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+
+.category-button:hover {
+
+    background-color: var(--main-gray);
+
+    color: var(--white);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+
+.category-button:active {
+
+    transform: translateY(0);
+
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.25);
+}
+
+
+
+/* ==================================================
+   PAGE END LINE
+   ================================================== */
+
+.page-end-line {
+
+    width: 92%;
+
+    height: 1px;
+
+    margin: 0 auto 40px auto;
+
+    background-color: var(--light-gray);
+}
+
+
+
+/* ==================================================
+   TABLET
+   ================================================== */
+
+@media (max-width: 991.98px) {
+
+
+    /* Header */
+
+    .portfolio-title {
+
+        font-size: 17px;
+    }
+
+
+
+    /* Navigation */
+
+    .desktop-navigation {
+
+        gap: 20px;
+
+        padding: 18px;
+    }
+
+
+    .desktop-navigation a {
+
+        font-size: 14px;
+    }
+
+
+
+    /* Introduction */
+
+    .intro-section {
+
+        padding: 40px 4vw;
+    }
+
+
+    .intro-text {
+
+        padding: 25px 15px;
+    }
+
+
+
+    /* Categories */
+
+    .portfolio-categories {
+
+        padding: 60px 5vw 20px 5vw;
+    }
+
+
+    .category-row {
+
+        min-height: 420px;
+
+        gap: 4vw;
+
+        margin-bottom: 100px;
+    }
+
+
+    .category-image {
+
+        width: 50%;
+    }
+
+
+    .category-text {
+
+        width: 50%;
+    }
+
+
+    .category-text h2 {
+
+        font-size: 32px;
+
+        margin-bottom: 20px;
+    }
+
+
+    .category-text p {
+
+        font-size: 15px;
+
+        line-height: 1.75;
+    }
+
+}
+
+
+
+/* ==================================================
+   MOBILE
+   ================================================== */
+
+@media (max-width: 767.98px) {
+
+
+    /* Header */
+
+    .portfolio-header {
+
+        min-height: 50px;
+    }
+
+
+    .portfolio-title {
+
+        font-size: 15px;
+
+        letter-spacing: 1px;
+
+        padding: 10px;
+    }
+
+
+
+    /* Navigation */
+
+    .portfolio-nav {
+
+        min-height: auto;
+    }
+
+
+    .desktop-navigation {
+
+        display: none;
+    }
+
+
+    .mobile-menu-button {
+
+        display: block;
+
+        margin-left: auto;
+    }
+
+
+    .mobile-navigation {
+
+        display: none;
+    }
+
+
+    .mobile-navigation.active {
+
+        display: block;
+    }
+
+
+
+    /* Introduction */
+
+    .intro-section {
+
+        min-height: auto;
+
+        padding: 30px 20px 50px 20px;
+    }
+
+
+
+    /* Profile Image */
+
+    .profile-image-wrapper {
+
+        padding: 5px 20px 30px 20px;
+    }
+
+
+    .profile-image {
+
+        width: 100%;
+
+        max-width: 280px;
+    }
+
+
+
+    /* Introduction Text */
+
+    .intro-text {
+
+        padding: 10px 5px;
+
+        text-align: left;
+    }
+
+
+    .intro-text h2 {
+
+        font-size: 30px;
+
+        margin-bottom: 8px;
+    }
+
+
+    .intro-text h3 {
+
+        font-size: 17px;
+
+        margin-bottom: 25px;
+    }
+
+
+    .intro-text p {
+
+        font-size: 15px;
+
+        line-height: 1.75;
+
+        margin-bottom: 20px;
+    }
+
+
+
+    /* Resume Buttons */
+
+    .resume-buttons {
+
+        width: 100%;
+
+        gap: 10px;
+
+        margin-top: 30px;
+    }
+
+
+    .resume-button {
+
+        flex: 1;
+
+        min-width: 0;
+
+        padding: 11px 10px;
+
+        font-size: 13px;
+    }
+
+
+
+    /* ==============================================
+       PORTFOLIO CATEGORIES
+       ============================================== */
+
+    .portfolio-categories {
+
+        padding: 40px 20px 20px 20px;
+    }
+
+
+    .category-row {
+
+        width: 100%;
+
+        min-height: auto;
+
+        margin: 0 auto 80px auto;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 0;
+    }
+
+
+    /* Image first */
+
+    .category-image {
+
+        width: 100%;
+
+        padding: 0 5px 25px 5px;
+
+        display: flex;
+
+        justify-content: center;
+    }
+
+
+    .category-image img {
+
+        width: 100%;
+
+        max-width: 100%;
+
+        height: auto;
+
+        display: block;
+    }
+
+
+    /* Text second */
+
+    .category-text {
+
+        width: 100%;
+
+        padding: 0 5px;
+    }
+
+
+    .category-text h2 {
+
+        margin: 0 0 18px 0;
+
+        font-size: 28px;
+    }
+
+
+    .category-text p {
+
+        margin: 0;
+
+        font-size: 15px;
+
+        line-height: 1.75;
+    }
+
+
+    /* Button third */
+
+    .category-button {
+
+        margin-top: 25px;
+
+        padding: 11px 20px;
+
+        font-size: 13px;
+    }
+
+
+
+    /* Page End */
+
+    .page-end-line {
+
+        width: 90%;
+
+        margin-bottom: 30px;
+    }
+
+}
+
+
+
+/* ==================================================
+   VERY SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 400px) {
+
+
+    /* Menu Button */
+
+    .mobile-menu-button {
+
+        width: 40px;
+
+        height: 36px;
+    }
+
+
+
+    /* Profile */
+
+    .profile-image {
+
+        max-width: 240px;
+    }
+
+
+
+    /* Introduction */
+
+    .intro-text h2 {
+
+        font-size: 27px;
+    }
+
+
+    .intro-text p {
+
+        font-size: 14px;
+    }
+
+
+
+    /* Categories */
+
+    .category-text h2 {
+
+        font-size: 26px;
+    }
+
+
+    .category-text p {
+
+        font-size: 14px;
+
+        line-height: 1.7;
+    }
+
+
+    .category-button {
+
+        font-size: 12px;
+
+        padding: 10px 16px;
+    }
+
+}

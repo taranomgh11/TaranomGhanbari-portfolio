@@ -1,0 +1,207 @@
+/* ==================================================
+   INTERFACE DESIGN PAGE
+   ================================================== */
+
+
+/* ==================================================
+   GENERAL PAGE SETTINGS
+   ================================================== */
+
+.interface-page {
+
+    width: 100%;
+
+    min-height: calc(100vh - 125px);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 80px 5vw 0 5vw;
+
+}
+
+
+
+/* ==================================================
+   UNDER CONSTRUCTION CONTENT
+   ================================================== */
+
+.interface-under-construction {
+
+    width: 100%;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    padding: 40px;
+
+    text-align: center;
+
+}
+
+
+
+/* ==================================================
+   MAIN MESSAGE
+   ================================================== */
+
+.interface-under-construction h2 {
+
+    width: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+    text-align: center;
+
+    font-size: clamp(24px, 3vw, 42px);
+
+    line-height: 1.5;
+
+    font-weight: 400;
+
+    letter-spacing: 0.5px;
+
+    color: var(--white);
+
+}
+
+
+
+/* ==================================================
+   FOOTER / END OF PAGE
+   ================================================== */
+
+.portfolio-footer {
+
+    width: 100%;
+
+    margin-top: 100px;
+
+    padding: 0 4vw 35px 4vw;
+
+}
+
+
+.footer-line {
+
+    width: 100%;
+
+    height: 1px;
+
+    background-color: var(--light-gray);
+
+}
+
+
+
+/* ==================================================
+   MOBILE
+   ================================================== */
+
+@media (max-width: 767.98px) {
+
+    .interface-page {
+
+        min-height: calc(100vh - 120px);
+
+        padding: 50px 20px 0 20px;
+
+    }
+
+
+    .interface-under-construction {
+
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 0 auto;
+
+        padding: 30px 20px;
+
+        text-align: center;
+
+    }
+
+
+    .interface-under-construction h2 {
+
+        width: 100%;
+
+        margin: 0;
+
+        text-align: center;
+
+        font-size: 24px;
+
+        line-height: 1.6;
+
+    }
+
+
+    .portfolio-footer {
+
+        margin-top: 75px;
+
+        padding-left: 20px;
+
+        padding-right: 20px;
+
+        padding-bottom: 25px;
+
+    }
+
+}
+
+
+
+/* ==================================================
+   VERY SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 400px) {
+
+    .interface-page {
+
+        padding-left: 15px;
+
+        padding-right: 15px;
+
+    }
+
+
+    .interface-under-construction {
+
+        padding-left: 15px;
+
+        padding-right: 15px;
+
+    }
+
+
+    .interface-under-construction h2 {
+
+        font-size: 21px;
+
+        line-height: 1.6;
+
+    }
+
+
+    .portfolio-footer {
+
+        padding-left: 15px;
+
+        padding-right: 15px;
+
+    }
+
+}

@@ -1,0 +1,470 @@
+/* ==================================================
+   PHOTOGRAPHY PAGE
+   ================================================== */
+
+
+/* ==================================================
+   GENERAL PAGE SETTINGS
+   ================================================== */
+
+.photography-page {
+
+    width: 100%;
+
+    padding: 55px 4vw 0 4vw;
+
+}
+
+
+.photography-page img {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+}
+
+
+
+/* ==================================================
+   PHOTO GROUPS
+   ================================================== */
+
+.photo-group {
+
+    width: 100%;
+
+    margin-top: 95px;
+
+}
+
+
+.first-photo-group {
+
+    margin-top: 55px;
+
+}
+
+
+
+/* ==================================================
+   PHOTO GRID
+   ================================================== */
+
+.photo-grid {
+
+    width: 100%;
+
+    display: grid;
+
+    align-items: start;
+
+}
+
+
+.two-column {
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+
+}
+
+
+.photo-item {
+
+    width: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+.photo-item img {
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+}
+
+
+
+/* ==================================================
+   INNER ROW
+   Keeps images in the same visual group
+   ================================================== */
+
+.group-inner-row {
+
+    margin-top: 30px;
+
+}
+
+
+
+/* ==================================================
+   PHOTO DESCRIPTIONS
+   ================================================== */
+
+.photo-description {
+
+    width: 100%;
+
+    max-width: 1000px;
+
+    margin-top: 30px;
+
+    color: var(--white);
+
+    font-size: clamp(14px, 1.2vw, 18px);
+
+    line-height: 1.75;
+
+    font-weight: 300;
+
+}
+
+
+
+/* ==================================================
+   TEXTURE GROUP
+   ================================================== */
+
+.texture-group {
+
+    margin-top: 110px;
+
+}
+
+
+
+/* ==================================================
+   PORTRAIT GROUP
+   ================================================== */
+
+.portrait-group {
+
+    margin-top: 110px;
+
+}
+
+
+
+/* ==================================================
+   FINAL SINGLE PHOTOS
+   ================================================== */
+
+.final-photo-group {
+
+    margin-top: 115px;
+
+}
+
+
+.single-landscape-photo {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+.single-landscape-photo img {
+
+    width: 100%;
+
+    max-width: 1150px;
+
+    height: auto;
+
+    object-fit: contain;
+
+}
+
+
+
+/* ==================================================
+   FOOTER
+   ================================================== */
+
+.portfolio-footer {
+
+    width: 100%;
+
+    margin-top: 100px;
+
+    padding: 0 4vw 35px 4vw;
+
+}
+
+
+.footer-line {
+
+    width: 100%;
+
+    height: 1px;
+
+    background-color: var(--light-gray);
+
+}
+
+
+
+/* ==================================================
+   LARGE SCREENS
+   Only adds more empty space on the sides
+   ================================================== */
+
+@media (min-width: 1200px) {
+
+    .photography-page {
+
+        max-width: 1700px;
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+        padding-left: 45px;
+
+        padding-right: 45px;
+
+    }
+
+}
+
+
+
+/* ==================================================
+   TABLET
+   ================================================== */
+
+@media (max-width: 991.98px) {
+
+
+    .photography-page {
+
+        padding-left: 4vw;
+
+        padding-right: 4vw;
+
+    }
+
+
+    .two-column {
+
+        gap: 22px;
+
+    }
+
+
+    .photo-group {
+
+        margin-top: 85px;
+
+    }
+
+
+    .texture-group,
+    .portrait-group {
+
+        margin-top: 95px;
+
+    }
+
+
+    .single-landscape-photo img {
+
+        max-width: 1000px;
+
+    }
+
+}
+
+
+
+/* ==================================================
+   MOBILE
+   ================================================== */
+
+@media (max-width: 767.98px) {
+
+
+    .photography-page {
+
+        padding: 35px 20px 0 20px;
+
+    }
+
+
+
+    /* ==========================================
+       PHOTO GROUPS
+       ========================================== */
+
+    .photo-group {
+
+        margin-top: 70px;
+
+    }
+
+
+    .first-photo-group {
+
+        margin-top: 35px;
+
+    }
+
+
+    .texture-group,
+    .portrait-group {
+
+        margin-top: 80px;
+
+    }
+
+
+
+    /* ==========================================
+       TWO COLUMN PHOTOS
+       ========================================== */
+
+    .two-column {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+
+    }
+
+
+    .group-inner-row {
+
+        margin-top: 18px;
+
+    }
+
+
+
+    /* ==========================================
+       DESCRIPTION
+       ========================================== */
+
+    .photo-description {
+
+        margin-top: 22px;
+
+        font-size: 14px;
+
+        line-height: 1.75;
+
+    }
+
+
+
+    /* ==========================================
+       FINAL SINGLE PHOTOS
+       ========================================== */
+
+    .final-photo-group {
+
+        margin-top: 75px;
+
+    }
+
+
+    .single-landscape-photo {
+
+        width: 100%;
+
+    }
+
+
+    .single-landscape-photo img {
+
+        width: 100%;
+
+        max-width: 100%;
+
+    }
+
+
+
+    /* ==========================================
+       FOOTER
+       ========================================== */
+
+    .portfolio-footer {
+
+        margin-top: 75px;
+
+        padding-left: 20px;
+
+        padding-right: 20px;
+
+        padding-bottom: 25px;
+
+    }
+
+}
+
+
+
+/* ==================================================
+   VERY SMALL MOBILE
+   ================================================== */
+
+@media (max-width: 400px) {
+
+
+    .photography-page {
+
+        padding-left: 15px;
+
+        padding-right: 15px;
+
+    }
+
+
+    .two-column {
+
+        gap: 14px;
+
+    }
+
+
+    .group-inner-row {
+
+        margin-top: 14px;
+
+    }
+
+
+    .photo-description {
+
+        font-size: 13px;
+
+        line-height: 1.7;
+
+    }
+
+
+    .photo-group {
+
+        margin-top: 60px;
+
+    }
+
+}
